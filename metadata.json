@@ -1,0 +1,7 @@
+{
+  "name": "ZenDay - Daily Task, Journal & Inspiration",
+  "description": "A mindful daily companion for managing tasks, recording reflections, and capturing sparks of inspiration, powered by Gemini AI for smart insights and prioritization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
